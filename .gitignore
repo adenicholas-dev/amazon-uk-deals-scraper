@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+*.csv
+*.json
